@@ -79,6 +79,13 @@ const Section2 = () => {
           aria-label="A masked hero watching over a New York rooftop"
           role="img"
         >
+          <div className="slide-one__scene-header" aria-hidden="true">
+            <span>LIVE FEED</span>
+            <span className="slide-one__scene-rec">
+              <i /> REC
+            </span>
+          </div>
+
           <div className="slide-one__moon" />
           <div className="slide-one__web-line slide-one__web-line--left" />
           <div className="slide-one__web-line slide-one__web-line--right" />
@@ -140,6 +147,11 @@ const Section2 = () => {
               <span>QUEENS, NEW YORK</span>
             </div>
             <span className="slide-one__card-coordinate">40°43&apos; N&nbsp; 73°47&apos; W</span>
+            <div className="slide-one__card-telemetry" aria-label="Rooftop conditions">
+              <span><b>18°</b> TEMP</span>
+              <span><b>12</b> KM/H</span>
+              <span><b>86%</b> SIGNAL</span>
+            </div>
           </div>
 
           <div className="slide-one__scene-index" aria-hidden="true">
