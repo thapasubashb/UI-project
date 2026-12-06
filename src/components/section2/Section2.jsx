@@ -30,6 +30,7 @@ const Section2 = () => {
             <span>NEW YORK CITY</span>
             <span className="slide-one__topline-divider" />
             <span>AFTER DARK</span>
+            <span className="slide-one__topline-code">02:17 AM</span>
           </div>
 
           <p className="slide-one__eyebrow">
@@ -44,8 +45,8 @@ const Section2 = () => {
           </h1>
 
           <p className="slide-one__description">
-            One city. A thousand rooftops. Someone is always watching over the
-            streets below.
+            One city. A thousand rooftops. Every shadow has a signal,
+            and every signal leads to you.
           </p>
 
           <div className="slide-one__actions">
