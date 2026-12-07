@@ -132,7 +132,9 @@ const Section5 = () => {
             <span className="slide-four__card-label">CITY STATUS</span>
             <span className="slide-four__card-title">
               <i />
-              {signalOn ? "SIGNAL TRANSMITTING" : "ALL QUIET. FOR NOW."}
+              <span key={signalOn ? "active" : "quiet"}>
+                {signalOn ? "SIGNAL TRANSMITTING" : "ALL QUIET. FOR NOW."}
+              </span>
             </span>
             <span className="slide-four__card-caption">A NEW DAY IS ON ITS WAY.</span>
           </div>

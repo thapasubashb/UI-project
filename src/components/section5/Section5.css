@@ -73,6 +73,7 @@
   font-size: 0.61rem;
   font-weight: 750;
   letter-spacing: 0.17em;
+  animation: slide-four-rise-in 600ms cubic-bezier(0.2, 0.75, 0.25, 1) 100ms both;
 }
 
 .slide-four__mark {
@@ -113,6 +114,7 @@
   font-size: 0.67rem;
   font-weight: 750;
   letter-spacing: 0.22em;
+  animation: slide-four-rise-in 600ms cubic-bezier(0.2, 0.75, 0.25, 1) 200ms both;
 }
 
 .slide-four__eyebrow > span {
@@ -140,6 +142,7 @@
   font-weight: 900;
   line-height: 0.86;
   letter-spacing: -0.055em;
+  animation: slide-four-rise-in 700ms cubic-bezier(0.2, 0.75, 0.25, 1) 300ms both;
 }
 
 .slide-four__title span {
@@ -156,6 +159,7 @@
   color: rgba(232, 237, 248, 0.67);
   font-size: clamp(0.96rem, 1.2vw, 1.08rem);
   line-height: 1.85;
+  animation: slide-four-rise-in 650ms cubic-bezier(0.2, 0.75, 0.25, 1) 420ms both;
 }
 
 .slide-four__quote {
@@ -163,6 +167,7 @@
   align-items: stretch;
   gap: 0.95rem;
   margin-top: 1.45rem;
+  animation: slide-four-rise-in 650ms cubic-bezier(0.2, 0.75, 0.25, 1) 520ms both;
 }
 
 .slide-four__quote-rule {
@@ -200,6 +205,7 @@
   letter-spacing: 0.15em;
   backdrop-filter: blur(24px) saturate(160%);
   transition: transform 250ms ease, border-color 250ms ease, background 250ms ease, box-shadow 250ms ease;
+  animation: slide-four-rise-in 650ms cubic-bezier(0.2, 0.75, 0.25, 1) 620ms both;
 }
 
 .slide-four__button:hover {
@@ -252,6 +258,7 @@
   font-size: 0.61rem;
   font-weight: 750;
   letter-spacing: 0.17em;
+  animation: slide-four-rise-in 650ms cubic-bezier(0.2, 0.75, 0.25, 1) 720ms both;
 }
 
 .slide-four__progress > span:first-child {
@@ -270,6 +277,7 @@
   height: 100%;
   background: linear-gradient(90deg, #ffd08a, #ff8e83);
   box-shadow: 0 0 10px rgba(255, 176, 111, 0.68);
+  animation: slide-four-progress-fill 900ms cubic-bezier(0.2, 0.75, 0.25, 1) 850ms both;
 }
 
 .slide-four__progress-caption {
@@ -333,6 +341,7 @@
   box-shadow: 0 0 95px rgba(255, 187, 113, 0.2), inset 0 0 35px rgba(255, 232, 193, 0.17);
   transform: translateX(-50%);
   transition: box-shadow 500ms ease;
+  animation: slide-four-sun-breathe 6s ease-in-out 1s infinite;
 }
 
 .slide-four__scene.is-active .slide-four__sun {
@@ -456,6 +465,10 @@
   letter-spacing: 0.08em;
 }
 
+.slide-four__card-title > span {
+  animation: slide-four-status-in 300ms ease both;
+}
+
 .slide-four__card-title i {
   width: 0.4rem;
   height: 0.4rem;
@@ -487,6 +500,7 @@
   font-weight: 750;
   letter-spacing: 0.15em;
   line-height: 1.8;
+  animation: slide-four-fade-in 800ms ease 900ms both;
 }
 
 .slide-four__footer {
@@ -512,6 +526,61 @@
   to {
     opacity: 1;
     transform: translateX(0);
+  }
+}
+
+@keyframes slide-four-rise-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes slide-four-fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-four-status-in {
+  from {
+    opacity: 0;
+    transform: translateX(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slide-four-progress-fill {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes slide-four-sun-breathe {
+  0%,
+  100% {
+    transform: translateX(-50%) scale(0.98);
+  }
+
+  50% {
+    transform: translateX(-50%) scale(1.03);
   }
 }
 
