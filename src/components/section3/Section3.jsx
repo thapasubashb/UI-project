@@ -121,7 +121,7 @@ const Section3 = () => {
             </div>
           </div>
 
-          <div className="slide-two__intel">
+          <div key={activeDistrict.id} className="slide-two__intel">
             <div className="slide-two__intel-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none">
                 <path d="M12 3 3.5 19h17L12 3Z" />
