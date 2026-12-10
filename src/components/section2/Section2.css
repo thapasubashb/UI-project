@@ -514,7 +514,7 @@
   gap: 0.65rem;
   padding: 1rem 1.15rem 0.85rem;
   border: 1px solid var(--slide-glass-edge);
-  border-radius: 1rem;
+  border-radius: 1.15rem;
   background:
     linear-gradient(135deg, rgba(234, 239, 255, 0.17), rgba(157, 176, 241, 0.055)),
     var(--slide-glass);
@@ -603,9 +603,9 @@
   justify-content: space-between;
   gap: 1rem;
   margin: auto auto 0;
-  padding-top: 1.5rem;
+  padding-top: 1.25rem;
   color: rgba(224, 231, 245, 0.34);
-  font-size: 0.55rem;
+  font-size: 0.53rem;
   font-weight: 700;
   letter-spacing: 0.2em;
 }
@@ -774,6 +774,10 @@
     min-height: clamp(26rem, 55vw, 36rem);
   }
 
+  .slide-one__glass-card {
+    min-width: 15.5rem;
+  }
+
   .slide-one__topline {
     margin-bottom: clamp(2.5rem, 6vh, 3.5rem);
     font-size: 0.55rem;
@@ -815,6 +819,14 @@
     font-size: clamp(3.75rem, 17vw, 5.75rem);
   }
 
+  .slide-one__topline {
+    gap: 0.55rem;
+  }
+
+  .slide-one__topline-divider {
+    width: 1rem;
+  }
+
   .slide-one__description {
     max-width: 25rem;
     margin-top: 1.2rem;
@@ -845,8 +857,9 @@
   .slide-one__glass-card {
     bottom: 0.8rem;
     left: 0.8rem;
-    min-width: 14.5rem;
-    padding: 0.8rem 0.9rem;
+    min-width: 13.75rem;
+    max-width: calc(100% - 1.6rem);
+    padding: 0.75rem 0.85rem;
   }
 
   .slide-one__scene-index {
