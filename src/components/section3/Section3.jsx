@@ -70,7 +70,7 @@ const Section3 = () => {
           <div className="slide-two__map-heading">
             <div>
               <span className="slide-two__map-overline">LIVE CITY GRID</span>
-              <h3>Neighborhood watch</h3>
+              <h3>Neighborhood Watch</h3>
             </div>
             <span className="slide-two__map-status">
               <span className="slide-two__live-dot" />
