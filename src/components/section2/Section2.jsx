@@ -41,7 +41,7 @@ const Section2 = () => {
           <h1 id="slide-one-title" className="slide-one__title">
             THE NIGHT
             <br />
-            IS <span>YOUNG.</span>
+            IS <span>OURS.</span>
           </h1>
 
           <p className="slide-one__description">
@@ -54,6 +54,7 @@ const Section2 = () => {
               className={`slide-one__button${suitedUp ? " is-suited" : ""}`}
               type="button"
               aria-pressed={suitedUp}
+              aria-label={suitedUp ? "Hero ready for the drop" : "Suit up for the night"}
               onClick={() => setSuitedUp((isSuited) => !isSuited)}
             >
               <span>{suitedUp ? "READY FOR THE DROP" : "SUIT UP"}</span>
