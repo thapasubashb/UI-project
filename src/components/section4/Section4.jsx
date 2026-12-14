@@ -5,7 +5,7 @@ const Section4 = () => {
   const [leaping, setLeaping] = useState(false);
 
   return (
-    <section className="section-four slide-three" aria-labelledby="slide-three-title">
+    <section id="the-leap" className="section-four slide-three" aria-labelledby="slide-three-title">
       <div className="slide-three__web" aria-hidden="true">
         <svg viewBox="0 0 600 600" fill="none">
           <circle cx="300" cy="300" r="90" />

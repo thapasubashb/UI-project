@@ -5,7 +5,7 @@ const Section2 = () => {
   const [suitedUp, setSuitedUp] = useState(false);
 
   return (
-    <section className="section-two slide-one" aria-labelledby="slide-one-title">
+    <section id="nightfall" className="section-two slide-one" aria-labelledby="slide-one-title">
       <div className="slide-one__web" aria-hidden="true">
         <svg viewBox="0 0 720 720" fill="none">
           <circle cx="360" cy="360" r="115" />

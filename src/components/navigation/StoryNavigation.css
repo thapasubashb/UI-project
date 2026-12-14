@@ -1,0 +1,95 @@
+.story-navigation {
+  position: fixed;
+  z-index: 50;
+  right: clamp(0.65rem, 2vw, 1.5rem);
+  top: 50%;
+  display: grid;
+  width: 3.15rem;
+  gap: 0.45rem;
+  padding: 0.45rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+  background: rgba(8, 10, 18, 0.72);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(18px) saturate(145%);
+  transform: translateY(-50%);
+}
+
+.story-navigation__link {
+  display: grid;
+  min-height: 2.25rem;
+  place-items: center;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  color: rgba(239, 243, 251, 0.5);
+  text-decoration: none;
+  transition: 180ms ease;
+}
+
+.story-navigation__number {
+  font-size: 0.58rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.story-navigation__label {
+  position: absolute;
+  right: calc(100% + 0.7rem);
+  width: max-content;
+  padding: 0.45rem 0.65rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 0.5rem;
+  background: rgba(8, 10, 18, 0.88);
+  color: #fff;
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(0.35rem);
+  transition: 180ms ease;
+}
+
+.story-navigation__link:hover,
+.story-navigation__link:focus-visible,
+.story-navigation__link.is-active {
+  border-color: rgba(255, 143, 154, 0.34);
+  background: rgba(255, 79, 103, 0.16);
+  color: #fff;
+}
+
+.story-navigation__link:hover .story-navigation__label,
+.story-navigation__link:focus-visible .story-navigation__label {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.story-navigation__link:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+@media (max-width: 680px) {
+  .story-navigation {
+    right: 50%;
+    bottom: 0.75rem;
+    top: auto;
+    width: auto;
+    grid-template-columns: repeat(3, 2.4rem);
+    transform: translateX(50%);
+  }
+
+  .story-navigation__link {
+    min-height: 2.4rem;
+  }
+
+  .story-navigation__label {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .story-navigation__link,
+  .story-navigation__label {
+    transition: none;
+  }
+}
