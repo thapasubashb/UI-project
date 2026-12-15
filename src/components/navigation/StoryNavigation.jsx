@@ -69,7 +69,7 @@ const StoryNavigation = () => {
             href={`#${chapter.id}`}
             aria-current={activeChapter === chapter.id ? "location" : undefined}
             onClick={(event) => {
-              event.preventEvent();
+              event.preventDefault();
               document.getElementById(chapter.id)?.scrollIntoView({
                 behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
                 block: "start",

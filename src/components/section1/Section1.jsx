@@ -18,25 +18,6 @@ const Section1 = () => {
 
       <div className="opening-slide__layout">
         <div className="opening-slide__copy">
-          <nav className="opening-slide__nav" aria-label="Main">
-            <a className="opening-slide__brand" href="#top" aria-label="Nightwatch home">
-              <span className="opening-slide__brand-mark" aria-hidden="true">
-                <svg viewBox="0 0 32 32" fill="none">
-                  <path d="M16 3 19 12l8-5-5 8 8 3-9 2 4 9-8-6-8 6 4-9-9-2 8-3-5-8 8 5 1-9Z" />
-                  <circle cx="16" cy="17" r="3" />
-                </svg>
-              </span>
-              <span>
-                <strong>NIGHTWATCH</strong>
-                <small>NEW YORK CITY</small>
-              </span>
-            </a>
-            <span className="opening-slide__nav-chip">
-              <i />
-              CITY-WIDE WATCH
-            </span>
-          </nav>
-
           <p className="opening-slide__eyebrow">
             <span className="opening-slide__eyebrow-index">01</span>
             <span className="opening-slide__eyebrow-rule" />

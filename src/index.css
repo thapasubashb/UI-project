@@ -18,7 +18,7 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 1rem;
+    scroll-padding-top: 6rem;
     scrollbar-gutter: stable;
 }
 
