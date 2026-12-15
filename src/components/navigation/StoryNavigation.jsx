@@ -4,7 +4,9 @@ import "./StoryNavigation.css";
 const chapters = [
   { id: "top", label: "Beginning", number: "01" },
   { id: "city-signals", label: "The Pulse", number: "02" },
-  { id: "the-promise", label: "The Promise", number: "03" },
+  { id: "nightfall", label: "Nightfall", number: "03" },
+  { id: "the-leap", label: "The Leap", number: "04" },
+  { id: "the-promise", label: "The Promise", number: "05" },
 ];
 
 const StoryNavigation = () => {
@@ -40,6 +42,14 @@ const StoryNavigation = () => {
           className={`story-navigation__link${activeChapter === chapter.id ? " is-active" : ""}`}
           href={`#${chapter.id}`}
           aria-current={activeChapter === chapter.id ? "location" : undefined}
+          onClick={(event) => {
+            event.preventDefault();
+            document.getElementById(chapter.id)?.scrollIntoView({
+              behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+              block: "start",
+            });
+            window.history.replaceState(null, "", `#${chapter.id}`);
+          }}
         >
           <span className="story-navigation__number">{chapter.number}</span>
           <span className="story-navigation__label">{chapter.label}</span>
