@@ -3,8 +3,8 @@ import "./StoryNavigation.css";
 
 const chapters = [
   { id: "top", label: "Beginning", number: "01" },
-  { id: "city-signals", label: "The Pulse", number: "02" },
-  { id: "nightfall", label: "Nightfall", number: "03" },
+  { id: "nightfall", label: "Nightfall", number: "02" },
+  { id: "city-signals", label: "The Pulse", number: "03" },
   { id: "the-leap", label: "The Leap", number: "04" },
   { id: "the-promise", label: "The Promise", number: "05" },
 ];

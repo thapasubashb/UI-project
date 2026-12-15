@@ -85,8 +85,8 @@ img {
     .site-flow__ambient {
         transform:
             translate3d(
-                calc((var(--page-scroll-progress, 0) - 0.5) * -12px),
-                calc(var(--page-scroll-progress, 0) * 18px),
+                var(--page-scroll-x, 0),
+                var(--page-scroll-y, 0),
                 0
             )
             scale(1.04);

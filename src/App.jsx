@@ -34,6 +34,8 @@ const App = () => {
         frame = requestAnimationFrame(() => {
           const progress = Math.min(window.scrollY / Math.max(document.body.scrollHeight - window.innerHeight, 1), 1);
           document.documentElement.style.setProperty("--page-scroll-progress", progress.toFixed(4));
+          document.documentElement.style.setProperty("--page-scroll-x", `${((progress - 0.5) * -12).toFixed(2)}px`);
+          document.documentElement.style.setProperty("--page-scroll-y", `${(progress * 18).toFixed(2)}px`);
         });
       };
 
