@@ -611,19 +611,34 @@
 }
 
 .slide-one.is-flow-stage-1 .slide-one__scene,
-.slide-one.is-flow-stage-1 .slide-one__bottomline {
+.slide-one.is-flow-stage-1 .slide-one__bottomline,
+.slide-one.is-flow-stage-1 .slide-one__glass-card,
+.slide-one.is-flow-stage-1 .slide-one__scene-index,
+.slide-one.is-flow-stage-1 .slide-one__status,
+.slide-one.is-flow-stage-2 .slide-one__glass-card,
+.slide-one.is-flow-stage-2 .slide-one__scene-index,
+.slide-one.is-flow-stage-2 .slide-one__status,
+.slide-one.is-flow-stage-2 .slide-one__bottomline {
   opacity: 0;
-  transform: translate3d(38px, 0, 0);
   pointer-events: none;
+}
+
+.slide-one.is-flow-stage-1 .slide-one__scene {
+  animation: none;
+  transform: translate3d(38px, 0, 0);
+}
+
+.slide-one.is-flow-stage-1 .slide-one__glass-card,
+.slide-one.is-flow-stage-1 .slide-one__scene-index,
+.slide-one.is-flow-stage-1 .slide-one__status,
+.slide-one.is-flow-stage-2 .slide-one__glass-card,
+.slide-one.is-flow-stage-2 .slide-one__scene-index,
+.slide-one.is-flow-stage-2 .slide-one__status {
+  animation: none;
 }
 
 .slide-one.is-flow-stage-2 .slide-one__scene {
   animation: slide-one-flow-from-right 950ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
-}
-
-.slide-one.is-flow-stage-2 .slide-one__bottomline,
-.slide-one.is-flow-stage-1 .slide-one__bottomline {
-  opacity: 0;
 }
 
 .slide-one.is-flow-stage-3 .slide-one__glass-card,
@@ -653,6 +668,30 @@
   from {
     opacity: 0;
     transform: translate3d(-24px, 0, 0);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes slide-one-flow-from-right {
+  from {
+    opacity: 0;
+    transform: translate3d(38px, 12px, 0) scale(0.985);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes slide-one-flow-finish {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
   }
 
   to {
