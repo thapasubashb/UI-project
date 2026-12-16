@@ -610,6 +610,45 @@
   letter-spacing: 0.2em;
 }
 
+.slide-one.is-flow-stage-1 .slide-one__scene,
+.slide-one.is-flow-stage-1 .slide-one__bottomline {
+  opacity: 0;
+  transform: translate3d(38px, 0, 0);
+  pointer-events: none;
+}
+
+.slide-one.is-flow-stage-2 .slide-one__scene {
+  animation: slide-one-flow-from-right 950ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+.slide-one.is-flow-stage-2 .slide-one__bottomline,
+.slide-one.is-flow-stage-1 .slide-one__bottomline {
+  opacity: 0;
+}
+
+.slide-one.is-flow-stage-3 .slide-one__glass-card,
+.slide-one.is-flow-stage-3 .slide-one__scene-index,
+.slide-one.is-flow-stage-3 .slide-one__status,
+.slide-one.is-flow-stage-3 .slide-one__bottomline {
+  animation: slide-one-flow-finish 700ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+.slide-one.is-flow-stage-3 .slide-one__status {
+  animation-delay: 80ms;
+}
+
+.slide-one.is-flow-stage-3 .slide-one__scene-index {
+  animation-delay: 180ms;
+}
+
+.slide-one.is-flow-stage-3 .slide-one__glass-card {
+  animation-delay: 260ms;
+}
+
+.slide-one.is-flow-stage-3 .slide-one__bottomline {
+  animation-delay: 360ms;
+}
+
 @keyframes slide-one-enter-left {
   from {
     opacity: 0;
