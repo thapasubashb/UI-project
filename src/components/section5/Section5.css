@@ -316,6 +316,60 @@
   pointer-events: none;
 }
 
+.slide-four__scene-header {
+  position: absolute;
+  z-index: 5;
+  top: clamp(1.25rem, 4vw, 2.1rem);
+  right: clamp(1.25rem, 4vw, 2.1rem);
+  left: clamp(1.25rem, 4vw, 2.1rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.72rem 0.82rem;
+  border: 1px solid rgba(255, 229, 198, 0.15);
+  border-radius: 0.85rem;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.035));
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(18px) saturate(145%);
+  transition: border-color 350ms ease, background 350ms ease;
+}
+
+.slide-four__scene-header span {
+  color: rgba(233, 239, 252, 0.43);
+  font-size: 0.48rem;
+  font-weight: 750;
+  letter-spacing: 0.16em;
+}
+
+.slide-four__scene-header strong {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  color: rgba(249, 247, 251, 0.78);
+  font-size: 0.56rem;
+  letter-spacing: 0.1em;
+}
+
+.slide-four__scene-header strong::before {
+  width: 0.35rem;
+  height: 0.35rem;
+  border-radius: 50%;
+  background: #7cebb6;
+  box-shadow: 0 0 9px rgba(99, 255, 183, 0.65);
+  content: "";
+}
+
+.slide-four__scene.is-active .slide-four__scene-header {
+  border-color: rgba(130, 182, 255, 0.32);
+  background: linear-gradient(135deg, rgba(76, 137, 228, 0.16), rgba(255, 255, 255, 0.045));
+}
+
+.slide-four__scene.is-active .slide-four__scene-header strong::before {
+  background: #76b4ff;
+  box-shadow: 0 0 9px rgba(99, 166, 255, 0.68);
+}
+
 .slide-four__sunrise {
   position: absolute;
   top: 40%;
@@ -729,6 +783,12 @@
 
   .slide-four__hero {
     width: min(80%, 25rem);
+  }
+
+  .slide-four__scene-header {
+    top: 1rem;
+    right: 1rem;
+    left: 1rem;
   }
 
   .slide-four__glass-card {

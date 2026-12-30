@@ -78,6 +78,10 @@ const Section5 = () => {
         </div>
 
         <div className={`slide-four__scene${signalOn ? " is-active" : ""}`}>
+          <div className="slide-four__scene-header" aria-live="polite">
+            <span>FINAL TRANSMISSION</span>
+            <strong>{signalOn ? "CONNECTED" : "STANDBY"}</strong>
+          </div>
           <div className="slide-four__sunrise" aria-hidden="true" />
           <div className="slide-four__sun" aria-hidden="true" />
           <div className="slide-four__stars" aria-hidden="true" />
