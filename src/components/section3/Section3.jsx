@@ -78,6 +78,22 @@ const Section3 = () => {
             </span>
           </div>
 
+          <div className="slide-two__districts" aria-label="City district signals">
+            {districts.map((district) => (
+              <button
+                key={district.id}
+                type="button"
+                className={`slide-two__district${activeDistrict.id === district.id ? " is-active" : ""}`}
+                aria-pressed={activeDistrict.id === district.id}
+                onClick={() => setActiveDistrict(district)}
+              >
+                <span className="slide-two__district-dot" aria-hidden="true" />
+                <span>{district.name}</span>
+                <small>{district.signal}</small>
+              </button>
+            ))}
+          </div>
+
           <div className="slide-two__map">
             <div className="slide-two__map-glow" aria-hidden="true" />
             <svg
