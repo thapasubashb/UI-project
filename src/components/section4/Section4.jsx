@@ -72,6 +72,10 @@ const Section4 = () => {
         </div>
 
         <div className={`slide-three__scene${leaping ? " is-leaping" : ""}`}>
+          <div className="slide-three__scene-status" aria-live="polite">
+            <span>{leaping ? "MISSION ACTIVE" : "ROOFTOP READY"}</span>
+            <strong>{leaping ? "SWING ROUTE 04" : "AWAITING YOUR SIGNAL"}</strong>
+          </div>
           <div className="slide-three__dawn" aria-hidden="true" />
           <div className="slide-three__moon" aria-hidden="true" />
           <div className="slide-three__city" aria-hidden="true">
