@@ -37,6 +37,21 @@ const Section1 = () => {
             presence above the streets. This city is never on its own.
           </p>
 
+          <div className="opening-slide__stats" aria-label="Hero patrol details">
+            <div>
+              <span>POST</span>
+              <strong>ROOFTOP 01</strong>
+            </div>
+            <div>
+              <span>WATCH</span>
+              <strong>AFTER DARK</strong>
+            </div>
+            <div>
+              <span>STATUS</span>
+              <strong><i /> ON PATROL</strong>
+            </div>
+          </div>
+
           <div className="opening-slide__actions">
             <a className="opening-slide__button" href="#city-signals">
               <span>EXPLORE THE CITY</span>
@@ -60,6 +75,10 @@ const Section1 = () => {
         </div>
 
         <div className={`opening-slide__scene${signalOn ? " is-alert" : ""}`}>
+          <div className="opening-slide__scene-topline">
+            <span>NIGHTWATCH / LIVE VIEW</span>
+            <span>{signalOn ? "SIGNAL ACTIVE" : "STANDBY"}</span>
+          </div>
           <div className="opening-slide__moon" aria-hidden="true" />
           <div className="opening-slide__stars" aria-hidden="true" />
           <div className="opening-slide__city" aria-hidden="true">
