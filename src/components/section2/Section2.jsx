@@ -1,24 +1,13 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import "./Section2.css";
 
 const Section2 = () => {
   const [suitedUp, setSuitedUp] = useState(false);
-  const [flowStage, setFlowStage] = useState(1);
-
-  useEffect(() => {
-    const secondStage = window.setTimeout(() => setFlowStage(2), 4000);
-    const thirdStage = window.setTimeout(() => setFlowStage(3), 8000);
-
-    return () => {
-      window.clearTimeout(secondStage);
-      window.clearTimeout(thirdStage);
-    };
-  }, []);
 
   return (
     <section
       id="nightfall"
-      className={`section-two slide-one is-flow-stage-${flowStage}`}
+      className="section-two slide-one"
       aria-labelledby="slide-one-title"
     >
       <div className="slide-one__web" aria-hidden="true">
